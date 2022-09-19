@@ -1,8 +1,8 @@
-#**HISTORIAS DE USUARIOS**
+**HISTORIAS DE USUARIOS**
 
-##FUENTE: https://asana.com/es/resources/user-stories
+FUENTE: https://asana.com/es/resources/user-stories
 
-###Resumen
+Resumen
 
 Una historia de usuario es una explicación informal de una función de software, escrita desde la perspectiva del usuario final. Por lo general, una historia de usuario seguirá el siguiente formato: “Como [perfil], quiero [objetivo del software], para lograr [resultado]”. Descubre cómo redactar historias de usuario efectivas que representen con precisión cómo una función de software generará valor para el usuario.
 

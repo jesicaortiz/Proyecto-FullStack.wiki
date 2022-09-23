@@ -1,1 +1,0 @@
-![](WhatsApp Image 2022-09-23 at 11.41.03.jpeg)

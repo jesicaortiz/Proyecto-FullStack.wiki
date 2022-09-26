@@ -1,1 +1,0 @@
-Registro de encuentros grupales. Idealmente 1 o 2 por semana.

@@ -12,3 +12,8 @@ _En la misma se elige el nombre de la empresa por decisión de la mayoría, sien
 _Se acuerda finalizar la documentación IEEE 830, unificar formato y paratextos, para posteriormente subirlo en la rama main y, de esa manera, finalizar el Sprint 0._
 
 _Se revisa nuevamente el Sprint 1 para planificar las tareas a realizar en la semana entrante. Se propone empezar a armar la estructura HTML y seguir la comunicación vía Whatsapp a la espera de novedades hasta la próxima reunión._
+
+# **Lunes 10/10/2022**
+
+##_Se realiza la tercera reunión en equipo._
+_Se habla del progreso de las tareas asignadas y se agrega a la maquetación web en HTML, los estilos con CSS. Se asigna un encargado para las tareas del Backend que se incluyen dentro del Sprint 1. Se comunica la posibilidad de la creación del logotipo del proyecto GAME MATE por un diseñador ajeno al Team. El mismo lo realizaría de manera gratuita. Se continuaran con las ceremonias diarias (Daily Scrum) mediante Whatsapp como se ha venido trabajando hasta ahora._

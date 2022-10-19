@@ -1,5 +1,5 @@
 # Rúbricas de valoración Sprint 0
-## Valoración grupal
+## Autoevaluación grupal
 
 _Logra conectarse al repositorio GitHub (colaboradores)._
 

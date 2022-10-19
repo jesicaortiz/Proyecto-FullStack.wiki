@@ -2,7 +2,7 @@
 ## Autoevaluación grupal 19/10/22
 EN PROCESO, LOGRADO, NO LOGRADO y NO EVIDENCIA
 
-_Logra conectarse al repositorio GitHub (colaboradores). **LOGRADO**
+Logra conectarse al repositorio GitHub (colaboradores). **LOGRADO**
 
 _Logra agregar Issues como Historia de Usuarios, se sugiere agregar Mínimo 20. **EN PROCESO**_
 
@@ -21,3 +21,30 @@ _Logra documentar el proyecto mediante en IEEE 830 para el cliente:  más requer
 _Utiliza kanban (Product Backlog, ToDo, In process, Finished). **LOGRADO**_
 
 _Logra Esquematizar el proyecto web (Mapa de sitio). **LOGRADO**_
+
+# Rúbricas de valoración Sprint 1
+## Autoevaluación grupal
+EN PROCESO, LOGRADO, NO LOGRADO y NO EVIDENCIA
+
+En relación al Frontend:_
+
+_Logra crear una estructura de carpetas de la web de manera prolija/ordenada y respetando reglas de nomenclatura en nombres de archivos y carpetas_
+
+_Logra crear la estructura semántica en todas las páginas web de la aplicación web (etiquetas semánticas)_
+
+_Logra la navegación funcional de la web_
+
+_Logra agregar estilos CSS_
+
+_Logra el web responsive_
+
+_Logra agregar Bootstrap_
+
+_En relación al Backend:_
+
+_Logra diseñar el modelo de datos conceptual (DER)_
+
+_Logra diseñar el modelo de datos lógico (Modelo Relacional) a partir del DER: (debe estar mínimo en 3ra forma normal - revisar)_
+
+_Logra diseñar el diagrama de clases
+Logra esquematizar mínimo un modelo MVC.

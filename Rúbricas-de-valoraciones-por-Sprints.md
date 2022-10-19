@@ -1,5 +1,5 @@
 # Rúbricas de valoración Sprint 0
-## Autoevaluación grupal_
+## Autoevaluación grupal
 EN PROCESO, NO LOGRADO y NO EVIDENCIA
 
 _Logra conectarse al repositorio GitHub (colaboradores)._

@@ -1,8 +1,8 @@
 # Rúbricas de valoración Sprint 0
-## Autoevaluación grupal
+## Autoevaluación grupal 19/10/22
 EN PROCESO, LOGRADO, NO LOGRADO y NO EVIDENCIA
 
-_Logra conectarse al repositorio GitHub (colaboradores). **LOGRADO**__
+_Logra conectarse al repositorio GitHub (colaboradores). **LOGRADO**
 
 _Logra agregar Issues como Historia de Usuarios, se sugiere agregar Mínimo 20. **EN PROCESO**_
 

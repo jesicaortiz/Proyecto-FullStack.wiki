@@ -1,12 +1,21 @@
-# Rúbricas de valoración Sprint 0_
-## Valoración grupal_
+# Rúbricas de valoración Sprint 0
+## Valoración grupal
+
 _Logra conectarse al repositorio GitHub (colaboradores)._
+
 _Logra agregar Issues como Historia de Usuarios, se sugiere agregar Mínimo 20._
+
 _Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final._
+
 _Logra realizar Commit: queda registro de participación de todos los miembros del grupo._
+
 _Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospective) y novedades del equipo._
+
 _Respeta Nomenclatura de las issues sugeridas._
+
 _Asigna y distribuye issues a cada miembro del equipo:
 Logra documentar el proyecto mediante en IEEE 830 para el cliente:  más requerimientos._
-_Utiliza kanban (Product Backlog, ToDo, In process, Finished).
-Logra Esquematizar el proyecto web (Mapa de sitio)._
+
+_Utiliza kanban (Product Backlog, ToDo, In process, Finished)._
+
+_Logra Esquematizar el proyecto web (Mapa de sitio)._

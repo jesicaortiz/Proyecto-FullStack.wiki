@@ -28,13 +28,13 @@ EN PROCESO, LOGRADO, NO LOGRADO y NO EVIDENCIA
 
 En relación al Frontend:_
 
-_Logra crear una estructura de carpetas de la web de manera prolija/ordenada y respetando reglas de nomenclatura en nombres de archivos y carpetas_
+Logra crear una estructura de carpetas de la web de manera prolija/ordenada y respetando reglas de nomenclatura en nombres de archivos y carpetas_
 
-_Logra crear la estructura semántica en todas las páginas web de la aplicación web (etiquetas semánticas)_
+_Logra crear la estructura semántica en todas las páginas web de la aplicación web (etiquetas semánticas) **LOGRADO**_
 
 _Logra la navegación funcional de la web_
 
-_Logra agregar estilos CSS_
+_Logra agregar estilos CSS **LOGRADO**_
 
 _Logra el web responsive_
 
@@ -46,5 +46,6 @@ _Logra diseñar el modelo de datos conceptual (DER)_
 
 _Logra diseñar el modelo de datos lógico (Modelo Relacional) a partir del DER: (debe estar mínimo en 3ra forma normal - revisar)_
 
-_Logra diseñar el diagrama de clases
-Logra esquematizar mínimo un modelo MVC.
+_Logra diseñar el diagrama de clases_
+
+_Logra esquematizar mínimo un modelo MVC.

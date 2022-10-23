@@ -18,3 +18,11 @@ _Se revisa nuevamente el Sprint 1 para planificar las tareas a realizar en la se
 
 ## _Se realiza la tercera reunión en equipo._
 _Se habla del progreso de las tareas asignadas y se agrega a la maquetación web en HTML, los estilos con CSS. Se asigna un encargado para las tareas del Backend que se incluyen dentro del Sprint 1. Se comunica la posibilidad de la creación del logotipo del proyecto GAME MATE por un diseñador ajeno al Team. El mismo lo realizaría de manera gratuita. Se continuaran con las ceremonias diarias (Daily Scrum) mediante Whatsapp como se ha venido trabajando hasta ahora._
+
+# **Miércoles 19/10/2022**
+
+## _Retrospectiva de Sprints._
+
+_Se realiza un cuarto encuentro en equipo con el fin de revisar lo hecho hasta el momento. Se revisa el sitio web en su totalidad. Se marcan detalles a mejorar. Se lleva a cabo una autoevaluación de los Sprints 0 y 1 según las rúbricas dadas. Se agrega la autoevaluación a la wiki._ 
+
+_Se revisan las tareas a realizar en el Sprint 2 para planificar las tareas a realizar en la semana entrante, incluyendo correcciones de Sprints anteriores. Se continua la comunicación vía Whatsapp diariamente (Daily Scrums)._

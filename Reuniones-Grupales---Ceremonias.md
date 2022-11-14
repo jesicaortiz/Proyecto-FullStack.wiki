@@ -27,6 +27,10 @@ _Se realiza un cuarto encuentro en equipo con el fin de revisar lo hecho hasta e
 
 _Se revisan las tareas a realizar en el Sprint 2 para planificar las tareas a realizar en la semana entrante, incluyendo correcciones de Sprints anteriores. Se continua la comunicación vía Whatsapp diariamente (Daily Scrums)._
 
-# **Retrospectiva Final**
+# **Lunes 14/11/2022**
 
-_https://easyretro.io/publicboard/bjPZqjSSOobZVfTzQg6khHN7fgo1/866189c7-ed3c-48d3-934e-f4c68c00ab9a
+## **Retrospectiva Final**
+
+###**Uso de plantilla Easy Retro**
+
+https://easyretro.io/publicboard/bjPZqjSSOobZVfTzQg6khHN7fgo1/866189c7-ed3c-48d3-934e-f4c68c00ab9a

@@ -26,3 +26,7 @@ _Se habla del progreso de las tareas asignadas y se agrega a la maquetación web
 _Se realiza un cuarto encuentro en equipo con el fin de revisar lo hecho hasta el momento. Se revisa el sitio web en su totalidad. Se marcan detalles a mejorar. Se lleva a cabo una autoevaluación de los Sprints 0 y 1 según las rúbricas dadas. Se agrega la autoevaluación a la wiki._ 
 
 _Se revisan las tareas a realizar en el Sprint 2 para planificar las tareas a realizar en la semana entrante, incluyendo correcciones de Sprints anteriores. Se continua la comunicación vía Whatsapp diariamente (Daily Scrums)._
+
+# **Retrospectiva Final**
+
+_https://easyretro.io/publicboard/bjPZqjSSOobZVfTzQg6khHN7fgo1/866189c7-ed3c-48d3-934e-f4c68c00ab9a

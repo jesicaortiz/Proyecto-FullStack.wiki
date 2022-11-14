@@ -27,6 +27,26 @@ _Se realiza un cuarto encuentro en equipo con el fin de revisar lo hecho hasta e
 
 _Se revisan las tareas a realizar en el Sprint 2 para planificar las tareas a realizar en la semana entrante, incluyendo correcciones de Sprints anteriores. Se continua la comunicación vía Whatsapp diariamente (Daily Scrums)._
 
+
+# **Lunes 24/10/2022**
+
+## _Sprint Planning._
+
+_Se realiza el quinto encuentro del grupo. Se revisan las correcciones realizadas. Se continúa trabajando en detalles de diseño de Front. Se Organizan las carpetas de la rama main según lo pedido. Se comienza con el Sprint 2; se asignan las tareas e issues a cada integrante. Se realiza una introducción de cada tarea para aclarar lo que se espera lograr en cada una. Se continua la comunicación vía Whatsapp diariamente (Daily Scrums)._
+
+# **Lunes 31/10/2022**
+
+## Restropectiva de Sprint._
+
+_Se realiza el sexto encuentro del grupo. Se revisan las correcciones realizadas. Se realiza la busqueda de un hosting para realizar el Wordpress de la empresa. Se muestra lo realizado hasta el momento correespondiente al Sprint 2. Se corrigen detalles relacionados a la base de datos y a la funcionalidad de formularios.  Se continua la comunicación vía Whatsapp diariamente (Daily Scrums)._
+
+# **Lunes 07/11/2022**
+
+## Restropectiva de Sprint._
+
+_Se realiza el séptimo encuentro del grupo. Se hace un punteo de las tareas realizadas. Se contrata un hosting pago para la realización de wordpress. Se analiza el proyecto en su totalidad en busca de errores para la corrección. Se continua la comunicación vía Whatsapp diariamente (Daily Scrums)._
+
+
 # **Lunes 14/11/2022**
 
 ## _Retrospectiva Final_

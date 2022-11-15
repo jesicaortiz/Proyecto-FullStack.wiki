@@ -51,6 +51,7 @@ _Se realiza el séptimo encuentro del grupo. Se hace un punteo de las tareas rea
 
 ## _Retrospectiva Final_
 
-Uso de plantilla Easy Retro
+Uso de plantilla Easy Retro_
 
 https://easyretro.io/publicboard/bjPZqjSSOobZVfTzQg6khHN7fgo1/866189c7-ed3c-48d3-934e-f4c68c00ab9a
+

@@ -1,2 +1,2 @@
-Coordinamos con el equipo la grabación de un video que explica todo lo realizado en nuestro proyecto "Game Mate". Cada uno de los integrantes grabó individualmente su presentación personal y todo lo que concierne referido al proyecto. El mismo se encuentra subido a la plataforma "YouTube".
+Coordinamos con el equipo la grabación de un video que explica todo lo realizado en nuestro proyecto "Game Mate". Cada uno de los integrantes grabó individualmente su presentación personal y todo lo que concierne referido al proyecto. El mismo se encuentra subido a la plataforma "YouTube":
 [Video final Proyecto Full Stack Grupo 50 ISPC 2022](https://youtu.be/gR-H_5noBBw)

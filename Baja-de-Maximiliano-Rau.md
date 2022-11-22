@@ -1,0 +1,1 @@
+Comunicamos que el integrante Maximiliano Rau se dio de baja de la carrera por lo que no figura en éste proyecto. Gracias
